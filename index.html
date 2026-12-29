@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Автобус 1067: СберСити — Строгино</title>
+<meta name="description" content="Расписание автобуса № 1067 между ЖК «СберСити» и метро «Строгино»">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f2f5f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="1067">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230b7a50%22/%3E%3Cpath fill=%22%23fff%22 d=%22M10 5h12a3 3 0 0 1 3 3v15a2 2 0 0 1-2 2v1.5a1.5 1.5 0 0 1-3 0V25h-8v1.5a1.5 1.5 0 0 1-3 0V25a2 2 0 0 1-2-2V8a3 3 0 0 1 3-3z%22/%3E%3Cpath fill=%22%230b7a50%22 d=%22M10 9h12v7H10z%22/%3E%3Ccircle cx=%2211.5%22 cy=%2220.5%22 r=%221.5%22 fill=%22%230b7a50%22/%3E%3Ccircle cx=%2220.5%22 cy=%2220.5%22 r=%221.5%22 fill=%22%230b7a50%22/%3E%3C/svg%3E">
+<!-- iOS не принимает SVG для экрана «Домой», поэтому здесь PNG 180×180 -->
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAQAElEQVR4nOxdCXgURdqu7pkkhIQkBALhhpAAAkGucIiGS0AJICyHgOuBgoLKj8Lqvy4qh4jLKpcn8iO4iwcioggul0AQkBsMNySEUwjhyk3u/qurunuadNVkEpOZKqfe56F4552v6/iqUldX99irfzRBkiSAoShA54qiCN3LdVll8DsMlRtU6N6uy7jVKPizygFwcKF7tW7zj4tR2wsgQ+jerMtG1wIVwQU3c1mdfGifFcEFN3NZQeMNHmMEF9zM7RKiIhShNUQ9BxxpAAoFF9zEZbSsVSR9vBFccIOrqxX8GY03mAMTF7r36na8+SGhNYzOzaHQvVeXcR8CxxikCi64g8tAG2PQHERwwU1cVj+ivXRJHXCAYz4idK/Xbf4PdwQCAiSod2VRezGFwKII3St1Wbs/aw61sUfo3q6jngMvclGIubaHKnTv1uGcowMQECABnQQDaI6qhoIL7uAy0PoQJAouuIlrZ0jxZ8EFN3Ob/0NiziFAhh03FID6E3VfjE/eJChscPOYHg3uqVeteq2A4EAfP+BeZBXkXctOu5Rxa8uF45vOHUm8lcK1PzGXqs8fpxZO+2wKMZjXo6qHz+4+onfj1oAlbDl/7B/bVyampXDnT7Nuq/JQe20vXV/dYq7el2NbD/b1nxk7/IM+T0ZWDweMISKk1pg2saH+gQdTzt0pzOfCn1YdzznQ7ofeeCRLyKBeNzDkPwMmPBLVQZZkwCRgxjqGR3QMb7Ll/PHsglzG/UnU9TOkXIV+sn1Z3HNd6kUB5tGtfvPP48ZXsfny6GfYc7Q35qT6RARxrbNhUf8s7tlejVoBTlA/KLRp9do/Jh3kzs/GGVK1a8EW6L4LYFbvH9l2UBRny+/BzTr2j2jLl58hl2ET0dqOI5QwZ1P/e5dBgEO82mUgX35W8BlS9aN6R65kyKDeIbxJ67AGgEO0qdUQzk958TPmsqZKJgv0gU09LrId4Ba9G7fixc9Yl/XxBoUql7Sxh0k9ms9uA6NjnQhe/Ix17bkV4Bh7FPM4xJpeOyAYcAuceS78jHXtuRVHf3J3yJreMKgm4BZq5jnxM9bteMdDkhy7HyzzID9/J97fdPrQzI1fnb+Vkp6bA9yL4CpVG4eGv9lvdN/m7Wk2MPO8+FnSzpCa99gNDiQ2dZrfi4qLp2/4YuiyWQlXkt3fMiBgojBpmIG3Nn0FM0Mz48XPWJdxjkuGQGFWJ2LXueNz41cDBvDutu9+OXvUiQEvflbw6XOUZWCMNAZnUadgXvz3gA1Any78ZQ39a078jLiMtk8VHKDxBhicRZ2CI1fPAWbgLDO8+BkFdmDcbDGNN6YlsAf0WgHBM7oP74XO72w7f+zN+JWpdzI1ewquZ6UDZuAsM3p54bJ2ul7GreePTYNlzMlkxP+GbtdzrP4HjHHdHLpdn91z5NAWnbEzH215n122jV33qcmed6ileNtUxpEt7/PRy8iC/w1dBg4DiRHep0kbYAL6qNvwDlfKyExd2DUmGa3G87zEZob60bDhHa6UkZm6UPc5HCojnAw8meYcrpSRmbqw65NUSWswLHCi1zQb3uFKGVmpC+0MKf7MDCf4VLPhHa6UkZm6sGv7HqgnYYWTfKrZ8A5XyshMXciKljH1fwU4Om/P6gTXgT8DHOUlfgtY8T/W7bgVozsu6J8+7fOsbgX/I4oKR3nJ37Lif6w7zpAyFVrh5K4bR3CljOyE+CRYifODHuZEt0l/ivbhShnZqQt0hlSfPyvahMngntHJrtP7Oq7hQhk9739DRz0Hfq8xtrgr9IxO9Rr/s1IXyuh5/xu6/u5zlkKyT2m9MVdwpYzshDJg7wxjet5d5/wy8nIMG8A5XCkjY2dI8WfUdlngP999zG7z2SOm9wLwDVfKyE5dqHdltZOD2kijAEvoZv21LV8WFBf2aoIOwpw79ua2b8zfEhEWGMzOeR+YGSff4vISy8iI/43QDrQ+RHvOmgV+PTt9/NrFRBuax9vUabIl8TfABmBmqN+5UEZ2uDbnANruqb62MThrOgWTYh9x0nTcCZiNyT2G0L/mxM9I1+YcePcDON76AxjVKegZde9LsYMBA/h7r+GxTaOpX/PiZ6TfNefgIqRh5sOPj27f44MdP25LOnIp7TpwLxqEhPWMbDPxgUEtapfyqDdH3rarRMJjodafMM2dAlbMR8NeACyDFz8jrp8hBfrOjILHRYVZnXfw4mdFO0NqCLpcUmFI5x28+FkN7YSddaZD3sGTt9k8Q0rnvIMXP6NQP0OKQj447+DFz2jOgYg586ZPrOm8gxc/Y2bHH8z9tXmviTWdd/DiZ8zs+l666T0virrIZVMHTgFt4s8eOZFyEfKW4Q17Rt4LKhllTZEXP+NQP0MKzOON6SwhY7oTv1/NuPXMivk7ko8bysP3dFww5Lm6QTVA5aAcKfLiZ6zgM6TaGINCSd89ZVF3gpd/WGyuJ4j1Jw+8tu5zUGkoR4q8+BnrMva45PC+YigM6jQcvJz004l9Vn31kV3wK1AJKF+KvPgZ6yXffQ4sIVM6DYcvny3HV38E5UuRFz9jXXacD0Mh4zyvqABwi/S8HF78jLms4DODqHdhn1+jnAVsV78prUo6N2oOKgHlSDE1K50XP2OOfjVBP0XIfpialUb0e4f6kXEtO1n1v7TpFl2nMagElCPFa1lpfHnbeG4F4LGHcb6fPtebN3hcaNVAs1LdP3D+4OdApaGsKR5NucCLnzGXgmaMBlpPogG1Ggzm9Jh6UT8/MwPQsS0pwZ2bYGVK8f5PXzt27SIXfsY6bByjtDmI5BhvHCF7+oYx07o2rJRpRKVi76Uz/ZbN4MjPkvbuc4BPGysaN4fs6bO2rQQc4vXNX/LlZwW9+xzteyj47QA6BxKz+q4Lpz7Zux5whU/2bth3KZEvP0Pd5tcjGvCG+OTj9ze+p2FIGOABuy6cHLf642Knm3hsAj+3AgC+16JzYOIM6oXFhU+uXHg9m6H3ndNwKf3GEysXFBYX8ehnWbvjYjxhjTgwcTb16znp0QsmbWbmEUgitiQlxHw45UZOJvv+JOo2v+6tsWrc0eeFFxYVfnvs1yMp5/s1a+9rswOWkJWf+/Sq99/aurJQKebRt5g7fjUBz1q54z+dOuDkZ7M8BZiltSf3q4xn3+p/cLi9aNx0g5wHPbhKVeACgqeNqpB006d/XXpa5izx5k9Dl3VVQktcBGOrjBfdRVRUui6CX3/qOjrPIeGWYupVMOdFdxEVla6L4Nefum48t4LmIJzyslRXRaTrGvj1p87xu88lbQ9Va0CI86S7WFkVk67r4Nafmi5reyBovLkr5El3CRWVrqvg2J+abnr3uWQJOdFd+QlqaFNR6bqYHL/+NHTOzpAS+enrv5daW9CmotI940Jyqg23/jQ4Pgnm2EN1cH70BTvWlFpb0Kai0p3nQnLIhld/GtxWpXsrRdG21fF2iMF50c9cv3L4SnKDkLBAP/8qdl9zJaXlZv925dzktZ+tP32wotJNvHHl8O+lJLfh9EF+/ekIq70+XPLEOy4FZ58bcw7UUgQX3MQdcw70WXDBHdyu9ySOEFgUoXunLpvmINpIA0xc6N6s2/xiWwHTDTnBBTe4DBwjDRBccDO3A3yKUIQitIQy0AcZBs8wCu5ZbvN7oCUQECDB8cQbcIT49r7QvV23o9WtPj3VQglzoXu5juccQIQitIZ2U39ihJJF4VX3tdmb1qwTUaOOLEnJN1OSblzJKyz4I/GH+FWNrtukdXgjGHPCleSDl5My8+78+fyGQ7vRk+A9MqDNV4EH9bNTPyvx65tnb15t995E1+P5S5v7xt/Xv0P9SB/Lk3CFxUXwhvunv67/9sgOpVhxMZ81qga9E/fUkOiufnafEhEWFBWm3clevGfDnC3fWuOJDKs7d9BYUEFY+MuarYkJbqsXO/6sWwCzhUf00IBqNQOCSjglwLeKi/FEhNb+77Mz6waF0vxrl20xDaJiHo2aHfdE3JLpp69dLjWf8waNe6ZzX3WZRwJsf7ApT33w0ee7xU1Zs2TVkZ3meKJq1O0Z2QZUEC7eTt2alOC2erE8t+Jpvnj4RGI1uHLtwJadDk1530nLMKNWYMi+SfNHto91Eqev3b51wjtju/SjtQwzqvsHLh350pePvWKOx8dewQ/xurMuZHxaEHclHufw775Ps3ZEp5R6bcOQmp+PmixLsuuOhlW+aNiLzWs1oMUZ/8Kcjg2iQFkwsFXnCV37G/H42mygQuHOetF+qYmFsGujFr9Omkf7Gy01hg3PzfIp+7P2sDGtf3YmMc63Hn4cTjxB2fHPAWPurdsEx+Nr8wEVCnfWiIxGF8WDYe3A4DGd++yeNHfj+FlVffxoTnEeT1zLmPrBNUG5AKc4j7XvUSLO5mH1JsU+AsoF2L7h+ILj8anYnkMB7qwd9HsrakvB01XlrrOElab/tWPPOQOehjN/uCB0ZTgHoJT43+r/BO2qxBtXfjy2p1hRBrXq3LxWfWJyU/uO/OLgVnP8/xw4hhbhuhP75m///nZO5kMtOk7tOyoQTpYtgOtnPH5X7Nuezt666s76sqsM4JEGaCoAGq80Hf6VB7n23gQDTuKvGRgUVbMu8aqZm76au201MgSzNn098YFBb8c9aTWD+Wlaow5cMOP4A339iUsM6LhRy+f898R+/PHDnWu/PrT98CsfwqloCUs4Wj0Y1fbnM7+tOLS9dmAIKAtGdehBLM7O5OML4n9wZ30RfqnJDSEoO5zE9mTMg8RLkm5cfW/rd2bLD3b8+GSnB5uF1bMaPxHTe/qGL7HlG31HESe2S/ZsgC3DnPrN7Iz3f1kzrd9jVuOR7XtsPn0Y7oK8u3WV654Z3vYBYss4f+ta/8VvOvdDhYeEM6RuCEFZm4ej9yOEA1p2Jl40dsV8q/1z3yzc9uK/rMb974mZtv4LbNO3RQerAazm19Yts6b+0Y6190e0Mt2h0MI1R3eX1TONQ2stfvR/rEnnFxX2+OBVbRnrxpqyK8ayFrcXt3Dg0jTDBLS8osV5T3gDYl0eupSEtv7usj9wKQluksKtsBL2ETXrGDaNqhNeYgl3yvMKC615yC0sGLxkptYkDF3jZfPt5gnvWDMG8dfl/7qVk2ktS2Vzde2nb5EpbuPbk47Cv1RSK6D8VIUCaHHCMhDXOCmZt2l5SM1Mqxtc8mfY4NTY1+6TX1jQJLQ2cUmMpxqV55P5g58ND6puTfc/+7esP3kAuL2OFHRvxX1jmBHuOX8y9v2/Eb/NmLMaEEGJrUVYfaL5hVupRuspEV5Ov2ltHBDt60fuPnfikeiuxAhXJ+zEeYCr3N7N23Vu1KJYKb6elR6fdDQ+MSGnIO+P+KRtvYinO/e1Jgrb8YurPvJIHaGeA88Q2QlpoNjHNGpGNL9wO5WWyqXbqZ0aNiM1jqa7z59sFd7Q+hW8MDP3zg9jp/WMalNirjq+WxwMYeN4d8uq97auKl+pXHeZVwAAB+tJREFUvx0zVSKtsUf8e7YH6wKfPpdw22SC00Cxp+19Xcu4TUvrOuXnnuqHhMFv61BuzSS+sbR3s7a07Xk4tE176LE9kxfU8A8sa9nf7PdY7WqEAWV1wq6DFxM9WBf6ryY4xhvPcxqI9sH+AUTja5lptPhhX028pJqfPwxrWO4JAzQTdOU9uK3CG52Bbah5W+ByeeH+7JRef7FGlZWX+8zX812PpzK4cYYUP7MALKHbdRoo9gGkDUqInPxcWro5+XnESwL9qkD7Em9VKCtgG/ri8Vd9ZZuL5f1kxERib/TqmiVFxUWerRcZrxLRvRZtxXhX6H6dBoo9/nO3Ircwn5auehiMBNTOJJ8//KZsGM/ikS+5Ut46QTX6kfZU4MC3/MAWj9eLrFcI3ptCXDFx9+s0UOypd7a0dkZLlwA0cCil3iqDW1IpGbez83Od2Axte/+99ZqUWt5Fj5IPr/xj7TIW6gX/lSgAGCsFFjgNBPs7BflE0xD1p/nI8QdVIXc2KCrJRj8RAteuc35eOXvTN7jptajVYP3zb9ckzVEgFg6d0OP9V5yUt1Fo7R6kOzjXMm+vOBRPK687uYyKqXfo2lcG94ROA8UerjCJ5iFVAmjpBlUhz2Gz8u4Ap79r/L9rls7etMKI51Tq5abTn7qSfpNoDLdcnZd30Qhyt/H2xq8B8Jz/Tbo653CokmEHPKbTQLHPyic3jmqwe6CkS7shDBcIMLyZlUH8dlfyiUW71pXIP+xLnvriPaK92jrp5Q3wqdItopX1Kjhmfb53syf9b9JlR0+C7rV4nNNAs0+/k020D9a6B0JatMaBolKuZNwifrtk93piHuC+2cXbqVZ72CtEhdWl5WFyr6HEbmPzqUOwyTFSF+gMKW4wePfD0xyQQbU/c+0y8YKa6sMN5LRCq1YjXpKkvmBU+j3tOvHb7YkJtDycu5lCvCS2aTQtD0917kO8ZMb65ezUxV1nSIGJe0oHZFDt954/RbygRe0GtHSjatUjXrL/4hlFrelr1q8UdV81g5b/86RLINCWCcE+uk7jWtUIJ4AycnNOplzyrP/NoWzaCUG9us49pQMyqPYpGbeIa5z6ITVp6RLvukGcSrkIv02+fsX6FRwCqmnPzhDyH+RPHqcOXkok2k99aDTRflfycY/73xzK+u/MAmO80biHdBqcxHP7TpbV3s/uA4cPq32wf1XiRngWeqoR2hyANUpC14iWtPxH1KhDvGT/hdNE+/siyK+9WL7vZ+Bp/5t1bc6BWgrQzw9q3CM6DU7iOXDhDPGSER1irfbD23UnGh++lITjh3fsiBPM6f0fJ+a/mq9/dN3GVnu4SV9UXGy1D/Kraj1zCtAmyrpjez3uf7NunnOoLUgycY/oNDiJZ8XBeOIlk3sNs9pP6T2MaPzdbzuN+Jfu3mg1iK7bpE+L9tb8zxs6nnhzJDUrjVje4e1iiRlIvpFSXFzscf+bdcecQzGNNx7kgAIn137/2074Z2e9BN58X/7Eq2b7xaNfUuciFqgt7MA2I84P438gRrhq7BvPdO1nzsPbA8eM7NCDmOGVB7cT8zygNfnE64GLZ1irCzuaraK1i3F+0KMcUOAkn4XFRVtOH+5DuoM1pO39l5u3+zX5ODSDkwbaIhbOBLPQXVwcZ25hwcGLiTGNmpcwgz3EgmHP/+3BEck3rsJ+uHmt+uGUwx+ZeXdmbfyKmOe2DSKJl8AisFYXsmT43VCNtuMJHVDgPJ7JqxbRLgzxD+jfqlNc6860lgEx+btFJeJ/Y92/acaw74mNjO4e2Sac/sT21DVL0RhBKC/th07XH9/Hgv/NuqyY+hPF1Ld7SqfBeTxwG2rt0T2gXNh6+vDJlIslYt519tjS3RtAuQBX1/BaYj4BemWD9ZLcgny4P8uC/82K45eaGAlpHi/12tHLZl9OuwHKiNTMtCGfziDGOWnlx0mkPQ/nKCgqHPZ/M2n5pC16M/NymKoFHMrar/QAdOaYAU5zeqnXQpvYuS/TdrKJuJx2/YG5LxcpRbQ4Y+a8EJ+Y4HqEeYUF3edPSbicTMtnC9IjNhBpd7IZ8b+Zy7rf9V6FAW5FbkGBK9fC1WP0rHELt62Gf77AKaDB4p0/tZjx9O/pN5zECc0GfPz61B+XOT/aA9BVPyTsajh19JHfk53kU6a0/lvZmez43+BSwKQB6MgxMIX4yQXAtT743m7juvVvGFo72D8A7pbCAucXFmbkZl+4lfr57o3fHvoFu8L1+Ae26TKxx5CGoWEh/oFVff1wk80pyDt34ypcSy/fu/l2TtafwG9mRW0cQECABBloW9aKZA7RskboXq7bfLtYn/2SdAuhe7Ve8t3nEsAnPoDQhW7z7Ux+1lRAoOScQ3DBDW437lqgfSTBBXdw/MSbJEIRWkM45yjbG3oFvAeyecdaASYudK/XZfy+DvxBXc/oELrQ8a8maPfKS4ZC927d5tspCrUdIEIRlghl3IOgUMLdicaF7vU6OkOKd0zRfRcHF7rX6+gMqeQYbwQX3OB22vlBEYpQ1hgwqYILjjh+m6CijjTa2KNxoQsdnecwPiv6+UF18BG6t+s235hIvG7B//BKxsSF7r269sQb0NYwggvu4MacQzLGG2DiQvdmHc85JK29oPEGOLjQvVq3+cSQ3wggIGB697kaCC64g8vaIkYbbwQX3MFRz6F/FlxwM7f5dCT9GqOAAAD/DwAA//9TkBeYAAAABklEQVQDACKgu/NGpIVuAAAAAElFTkSuQmCC">
+<script>
+  // Класс js включает живую версию. Если скрипт упадёт при запуске, вернётся статичное расписание
+  var root1067 = document.documentElement;
+  root1067.className = 'js';
+  window.onerror = function () { if (!window.ready1067) root1067.className = ''; };
+  // Сохранённая тема применяется до отрисовки, чтобы страница не мигала
+  try {
+    var savedTheme = localStorage.getItem('1067-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+  } catch (e) {}
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f2f5f3;
+    --card: #ffffff;
+    --track: #e4eae6;
+    --text: #14201a;
+    --muted: #5b6961;
+    --past: #79877f;
+    --line: #e8edea;
+    --pill: #edf3ef;
+    --selected: #ffffff;
+    --accent: #0b7a50;
+    --on-accent: #ffffff;
+    --hero: #0a6846;
+    --hero-text: #ffffff;
+    --hero-muted: #c3e2d4;
+    --hero-line: rgba(255, 255, 255, .18);
+    --shadow: 0 1px 2px rgba(20, 50, 35, .05), 0 8px 24px rgba(20, 50, 35, .06);
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0d1210;
+    --card: #171e1a;
+    --track: #1f2823;
+    --text: #edf3ef;
+    --muted: #9caaa2;
+    --past: #75837b;
+    --line: #242e29;
+    --pill: #25302a;
+    --selected: #38473f;
+    --accent: #3ecb8f;
+    --on-accent: #06251a;
+    --hero: #0d4a34;
+    --hero-text: #f3fbf7;
+    --hero-muted: #a5d3bf;
+    --hero-line: rgba(255, 255, 255, .14);
+    --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .22);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      color-scheme: dark;
+      --bg: #0d1210;
+      --card: #171e1a;
+      --track: #1f2823;
+      --text: #edf3ef;
+      --muted: #9caaa2;
+      --past: #75837b;
+      --line: #242e29;
+      --pill: #25302a;
+      --selected: #38473f;
+      --accent: #3ecb8f;
+      --on-accent: #06251a;
+      --hero: #0d4a34;
+      --hero-text: #f3fbf7;
+      --hero-muted: #a5d3bf;
+      --hero-line: rgba(255, 255, 255, .14);
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .22);
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; }
+  [hidden] { display: none !important; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 400 16px/1.45 -apple-system, BlinkMacSystemFont, Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    padding:
+      calc(16px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right))
+      calc(24px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer;
+    -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none;
+    -webkit-user-select: none; user-select: none; touch-action: manipulation;
+  }
+  button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  time, .num, .minutes { font-variant-numeric: tabular-nums; }
+
+  .page { max-width: 1000px; margin: 0 auto; display: grid; gap: 16px; }
+
+  /* Без JavaScript показывается статичное расписание, с ним живая версия */
+  html:not(.js) .live, html.js .static { display: none !important; }
+  .static { display: grid; gap: 16px; }
+  .static section { background: var(--card); border-radius: 24px; padding: 20px; box-shadow: var(--shadow); min-width: 0; }
+  .static section > p { color: var(--muted); font-size: 14px; margin: 2px 0 8px; }
+  .static summary { min-height: 48px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 17px; font-weight: 600; color: var(--accent); cursor: pointer; }
+  .notice { background: var(--hero); color: var(--hero-text); border-radius: 18px; padding: 14px 18px; font-size: 15px; }
+
+  /* Шапка */
+  header { display: flex; align-items: center; gap: 14px; }
+  .route {
+    background: var(--accent); color: var(--on-accent);
+    font-size: 22px; font-weight: 700; line-height: 1;
+    padding: 11px 13px; border-radius: 13px;
+  }
+  .heading { flex: 1; min-width: 0; }
+  h1 { font-size: 19px; line-height: 1.25; font-weight: 650; letter-spacing: -.01em; }
+  .heading p { color: var(--muted); font-size: 14px; }
+  .theme {
+    width: 44px; height: 44px; flex: none; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--card); box-shadow: var(--shadow);
+  }
+  .theme svg { width: 20px; height: 20px; }
+
+  /* Переключатели */
+  .controls { display: grid; gap: 10px; }
+  .segment { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; background: var(--track); border-radius: 16px; }
+  .segment button {
+    min-height: 50px; padding: 8px 10px; border-radius: 12px;
+    color: var(--muted); font-weight: 600; line-height: 1.25;
+    transition: background-color .18s, color .18s;
+  }
+  .segment button small { display: block; font-size: 13px; font-weight: 400; margin-top: 2px; }
+  .segment button[aria-pressed="true"] { background: var(--selected); color: var(--text); box-shadow: 0 1px 4px rgba(0, 0, 0, .12); }
+  .segment button[aria-pressed="true"] small { color: inherit; opacity: .75; }
+
+  /* Ближайший рейс */
+  .hero { background: var(--hero); color: var(--hero-text); border-radius: 24px; padding: 22px; box-shadow: var(--shadow); }
+  .hero-label { color: var(--hero-muted); font-size: 15px; }
+  .hero-time { display: block; font-size: 72px; line-height: 1.05; font-weight: 700; letter-spacing: -.035em; margin: 2px 0; }
+  .hero-wait { font-size: 21px; font-weight: 600; }
+  .hero-stop { color: var(--hero-muted); font-size: 14px; margin-top: 6px; }
+  .following { border-top: 1px solid var(--hero-line); margin-top: 18px; padding-top: 14px; }
+  .following ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+  .following time { display: block; font-size: 21px; font-weight: 650; }
+  .following span { display: block; color: var(--hero-muted); font-size: 13px; line-height: 1.35; }
+
+  /* Компактная панель: появляется, когда карточка рейса ушла за верхний край */
+  .bar {
+    position: fixed; z-index: 10; top: 0; left: 0; right: 0; width: 100%;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    min-height: calc(56px + env(safe-area-inset-top));
+    padding: calc(8px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+    background: var(--hero); color: var(--hero-text); text-align: left;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, .2);
+    visibility: hidden; transform: translateY(-110%);
+    transition: transform .22s ease-out, visibility .22s;
+  }
+  .bar.shown { visibility: visible; transform: none; }
+  .bar:focus-visible { outline-color: var(--hero-text); outline-offset: -5px; }
+  .bar-route { font-size: 15px; font-weight: 600; line-height: 1.25; }
+  .bar-next { display: flex; align-items: baseline; gap: 8px; flex: none; }
+  .bar-next time { font-size: 24px; line-height: 1; font-weight: 700; }
+  .bar-next span { color: var(--hero-muted); font-size: 14px; }
+
+  /* С экрана «Домой» iOS рисует белые часы поверх страницы: им нужен тёмный фон */
+  @media (display-mode: standalone) {
+    body::before {
+      content: ""; position: fixed; z-index: 9; top: 0; left: 0; right: 0;
+      height: env(safe-area-inset-top); background: var(--hero);
+    }
+  }
+
+  /* Сетка расписания */
+  .schedule { background: var(--card); border-radius: 24px; padding: 20px; box-shadow: var(--shadow); min-width: 0; }
+  .schedule-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 16px; padding-bottom: 12px; }
+  h2 { font-size: 19px; font-weight: 650; letter-spacing: -.01em; }
+  .schedule-head p, .hint { color: var(--muted); font-size: 14px; }
+  .hint { padding-bottom: 12px; }
+  .hours { list-style: none; padding: 0; }
+  .hour { display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line); }
+  .hour-num { font-size: 27px; line-height: 1; font-weight: 700; letter-spacing: -.02em; }
+  .hour.past .hour-num { color: var(--past); font-weight: 500; }
+  .hour.current .hour-num { color: var(--accent); }
+  .minutes { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .minutes time, .minutes span {
+    display: block; min-width: 46px; padding: 7px 10px; border-radius: 11px;
+    background: var(--pill); font-size: 17px; line-height: 1.3; font-weight: 600; text-align: center;
+  }
+  .minutes .past time { background: transparent; color: var(--past); font-weight: 400; }
+  .minutes .next time { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+
+  footer { color: var(--muted); font-size: 13px; text-align: center; }
+
+  @media (max-width: 380px) {
+    .segment button { font-size: 14px; padding-inline: 6px; }
+    .segment button small { font-size: 12px; }
+    .hero-time { font-size: 62px; }
+    h1 { font-size: 17px; }
+  }
+  @media (min-width: 820px) {
+    body { padding-top: calc(32px + env(safe-area-inset-top)); }
+    .page { grid-template-columns: 350px minmax(0, 1fr); gap: 20px; align-items: start; }
+    header, .controls, .static, footer { grid-column: 1 / -1; }
+    .static { grid-template-columns: 1fr 1fr; align-items: start; gap: 20px; }
+    .notice { grid-column: 1 / -1; }
+    .controls { grid-template-columns: 1fr 260px; gap: 20px; }
+    .hero { position: sticky; top: calc(20px + env(safe-area-inset-top)); padding: 26px; }
+    .hero-time { font-size: 88px; }
+    .schedule { padding: 24px 28px; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<button class="bar live" id="bar" type="button">
+  <span class="bar-route" id="barRoute"></span>
+  <span class="bar-next"><time id="barTime"></time><span id="barWait"></span></span>
+</button>
+<div class="page">
+  <header>
+    <div class="route num" aria-label="Маршрут 1067">1067</div>
+    <div class="heading">
+      <h1>СберСити — м. Строгино</h1>
+      <p>Расписание автобуса</p>
+    </div>
+    <button class="theme live" id="theme" type="button"></button>
+  </header>
+
+  <div class="controls live">
+    <div class="segment" id="direction" role="group" aria-label="Направление">
+      <button type="button" data-value="toMetro">СберСити → м. Строгино<small>западный вход</small></button>
+      <button type="button" data-value="toCity">м. Строгино → СберСити<small>восточный вход</small></button>
+    </div>
+    <div class="segment" id="day" role="group" aria-label="День недели">
+      <button type="button" data-value="weekday">Будни</button>
+      <button type="button" data-value="weekend">Выходные</button>
+    </div>
+  </div>
+
+  <section class="hero live" aria-label="Ближайший автобус">
+    <p class="hero-label" id="heroLabel"></p>
+    <time class="hero-time" id="heroTime"></time>
+    <p class="hero-wait" id="heroWait"></p>
+    <p class="hero-stop" id="heroStop"></p>
+    <div class="following" id="following">
+      <p class="hero-label">Следующие рейсы</p>
+      <ul id="followingList"></ul>
+    </div>
+  </section>
+
+  <main class="schedule live">
+    <div class="schedule-head">
+      <h2 id="scheduleTitle"></h2>
+      <p class="num" id="scheduleRange"></p>
+    </div>
+    <p class="hint" id="hint" hidden></p>
+    <ul class="hours" id="hours"></ul>
+  </main>
+
+  <!-- Расписание хранится здесь: его видно без скриптов, и отсюда же его читает JavaScript.
+       Чтобы изменить рейс, правьте минуты в этом блоке. -->
+  <div class="static" id="static">
+    <p class="notice">Откройте страницу в Safari по ссылке — в режиме предпросмотра файла отключены скрипты</p>
+    <section data-direction="toMetro" data-title="СберСити → м. Строгино" data-stop="Отправление: СберСити">
+      <h2>СберСити → м. Строгино</h2>
+      <p>Отправление: СберСити</p>
+      <details data-day="weekday" open>
+        <summary>Будни</summary>
+        <ul class="hours">
+          <li class="hour"><span class="hour-num num">06</span><ul class="minutes"><li><span>00</span></li><li><span>18</span></li><li><span>36</span></li><li><span>54</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">07</span><ul class="minutes"><li><span>12</span></li><li><span>32</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">08</span><ul class="minutes"><li><span>15</span></li><li><span>38</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">09</span><ul class="minutes"><li><span>01</span></li><li><span>24</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">10</span><ul class="minutes"><li><span>22</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">11</span><ul class="minutes"><li><span>24</span></li><li><span>56</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">12</span><ul class="minutes"><li><span>27</span></li><li><span>59</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">13</span><ul class="minutes"><li><span>31</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">14</span><ul class="minutes"><li><span>02</span></li><li><span>34</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">15</span><ul class="minutes"><li><span>01</span></li><li><span>28</span></li><li><span>56</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">16</span><ul class="minutes"><li><span>29</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">17</span><ul class="minutes"><li><span>02</span></li><li><span>38</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">18</span><ul class="minutes"><li><span>14</span></li><li><span>49</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">19</span><ul class="minutes"><li><span>12</span></li><li><span>35</span></li><li><span>58</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">20</span><ul class="minutes"><li><span>22</span></li><li><span>46</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">21</span><ul class="minutes"><li><span>11</span></li></ul></li>
+        </ul>
+      </details>
+      <details data-day="weekend">
+        <summary>Выходные</summary>
+        <ul class="hours">
+          <li class="hour"><span class="hour-num num">06</span><ul class="minutes"><li><span>00</span></li><li><span>38</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">07</span><ul class="minutes"><li><span>16</span></li><li><span>35</span></li><li><span>54</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">08</span><ul class="minutes"><li><span>14</span></li><li><span>34</span></li><li><span>59</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">09</span><ul class="minutes"><li><span>24</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">10</span><ul class="minutes"><li><span>22</span></li><li><span>50</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">11</span><ul class="minutes"><li><span>19</span></li><li><span>41</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">12</span><ul class="minutes"><li><span>03</span></li><li><span>25</span></li><li><span>48</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">13</span><ul class="minutes"><li><span>12</span></li><li><span>36</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">14</span><ul class="minutes"><li><span>00</span></li><li><span>25</span></li><li><span>50</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">15</span><ul class="minutes"><li><span>15</span></li><li><span>41</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">16</span><ul class="minutes"><li><span>08</span></li><li><span>39</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">17</span><ul class="minutes"><li><span>10</span></li><li><span>40</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">18</span><ul class="minutes"><li><span>11</span></li><li><span>42</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">19</span><ul class="minutes"><li><span>12</span></li><li><span>43</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">20</span><ul class="minutes"><li><span>13</span></li><li><span>40</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">21</span><ul class="minutes"><li><span>07</span></li><li><span>35</span></li></ul></li>
+        </ul>
+      </details>
+    </section>
+    <section data-direction="toCity" data-title="м. Строгино → СберСити" data-stop="Отправление: м. Строгино, восточный вход, ост. 7А">
+      <h2>м. Строгино → СберСити</h2>
+      <p>Отправление: м. Строгино, восточный вход, ост. 7А</p>
+      <details data-day="weekday" open>
+        <summary>Будни</summary>
+        <ul class="hours">
+          <li class="hour"><span class="hour-num num">06</span><ul class="minutes"><li><span>35</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">07</span><ul class="minutes"><li><span>00</span></li><li><span>25</span></li><li><span>49</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">08</span><ul class="minutes"><li><span>11</span></li><li><span>33</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">09</span><ul class="minutes"><li><span>02</span></li><li><span>32</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">10</span><ul class="minutes"><li><span>03</span></li><li><span>34</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">11</span><ul class="minutes"><li><span>06</span></li><li><span>38</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">12</span><ul class="minutes"><li><span>10</span></li><li><span>41</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">13</span><ul class="minutes"><li><span>12</span></li><li><span>43</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">14</span><ul class="minutes"><li><span>13</span></li><li><span>41</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">15</span><ul class="minutes"><li><span>09</span></li><li><span>36</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">16</span><ul class="minutes"><li><span>10</span></li><li><span>43</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">17</span><ul class="minutes"><li><span>16</span></li><li><span>50</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">18</span><ul class="minutes"><li><span>15</span></li><li><span>40</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">19</span><ul class="minutes"><li><span>06</span></li><li><span>32</span></li><li><span>57</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">20</span><ul class="minutes"><li><span>22</span></li><li><span>47</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">21</span><ul class="minutes"><li><span>15</span></li><li><span>43</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">22</span><ul class="minutes"><li><span>11</span></li></ul></li>
+        </ul>
+      </details>
+      <details data-day="weekend">
+        <summary>Выходные</summary>
+        <ul class="hours">
+          <li class="hour"><span class="hour-num num">06</span><ul class="minutes"><li><span>35</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">07</span><ul class="minutes"><li><span>13</span></li><li><span>51</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">08</span><ul class="minutes"><li><span>15</span></li><li><span>40</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">09</span><ul class="minutes"><li><span>08</span></li><li><span>37</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">10</span><ul class="minutes"><li><span>06</span></li><li><span>35</span></li><li><span>56</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">11</span><ul class="minutes"><li><span>17</span></li><li><span>39</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">12</span><ul class="minutes"><li><span>01</span></li><li><span>24</span></li><li><span>48</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">13</span><ul class="minutes"><li><span>12</span></li><li><span>37</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">14</span><ul class="minutes"><li><span>02</span></li><li><span>27</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">15</span><ul class="minutes"><li><span>22</span></li><li><span>52</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">16</span><ul class="minutes"><li><span>23</span></li><li><span>53</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">17</span><ul class="minutes"><li><span>24</span></li><li><span>55</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">18</span><ul class="minutes"><li><span>26</span></li><li><span>56</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">19</span><ul class="minutes"><li><span>27</span></li><li><span>55</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">20</span><ul class="minutes"><li><span>23</span></li><li><span>50</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">21</span><ul class="minutes"><li><span>17</span></li><li><span>44</span></li></ul></li>
+          <li class="hour"><span class="hour-num num">22</span><ul class="minutes"><li><span>11</span></li></ul></li>
+        </ul>
+      </details>
+    </section>
+  </div>
+
+  <footer>Время московское. Автобус может отклоняться от расписания из-за пробок.</footer>
+</div>
+
+
+<script>
+(function () {
+  'use strict';
+
+  // Расписание из блока #static: час -> минуты отправления
+  var SCHEDULE = {};
+  function each(list, fn) { Array.prototype.forEach.call(list, fn); }
+  each(document.querySelectorAll('#static section'), function (section) {
+    var entry = { title: section.getAttribute('data-title'), stop: section.getAttribute('data-stop') };
+    each(section.querySelectorAll('details'), function (details) {
+      var table = entry[details.getAttribute('data-day')] = {};
+      each(details.querySelectorAll('.hour'), function (row) {
+        var minutes = [];
+        each(row.querySelectorAll('.minutes span'), function (span) { minutes.push(span.textContent.trim()); });
+        table[row.querySelector('.hour-num').textContent.trim()] = minutes.join(' ');
+      });
+    });
+    SCHEDULE[section.getAttribute('data-direction')] = entry;
+  });
+  var DAY_NAME = { weekday: 'Будни', weekend: 'Выходные' };
+  var $ = function (id) { return document.getElementById(id); };
+
+  var store = {
+    get: function (key) { try { return localStorage.getItem('1067-' + key); } catch (e) { return null; } },
+    set: function (key, value) {
+      try {
+        if (value === null) localStorage.removeItem('1067-' + key);
+        else localStorage.setItem('1067-' + key, value);
+      } catch (e) {}
+    }
+  };
+
+  // Плоский список рейсов в минутах от полуночи
+  function trips(direction, day) {
+    var table = SCHEDULE[direction][day];
+    return Object.keys(table).sort().reduce(function (list, hour) {
+      return list.concat(table[hour].split(' ').map(function (m) { return hour * 60 + Number(m); }));
+    }, []);
+  }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function clock(t) { return pad(Math.floor(t / 60)) + ':' + pad(t % 60); }
+  function wait(min) {
+    if (min === 0) return 'сейчас';
+    var h = Math.floor(min / 60), m = min % 60;
+    return 'через ' + [h ? h + ' ч' : '', m ? m + ' мин' : ''].filter(Boolean).join(' ');
+  }
+
+  // Московское время: UTC+3 круглый год, поэтому Intl и часовой пояс устройства не нужны
+  function getNow() {
+    var date = new Date(Date.now() + 3 * 3600 * 1000);
+    var weekday = date.getUTCDay();
+    var type = function (d) { return d === 0 || d === 6 ? 'weekend' : 'weekday'; };
+    return {
+      minutes: date.getUTCHours() * 60 + date.getUTCMinutes(),
+      weekday: weekday,
+      today: type(weekday),
+      tomorrow: type((weekday + 1) % 7)
+    };
+  }
+
+  var now = getNow();
+  var direction = store.get('direction') === 'toCity' ? 'toCity' : 'toMetro';
+  var day = now.today;
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+  function fill(parent, children) {
+    while (parent.firstChild) parent.removeChild(parent.firstChild);
+    children.forEach(function (child) { parent.appendChild(child); });
+  }
+  function timeEl(t, text) {
+    var node = el('time', '', text || clock(t));
+    node.dateTime = clock(t);
+    return node;
+  }
+
+  function renderHero() {
+    var upcoming = trips(direction, now.today).filter(function (t) { return t >= now.minutes; });
+    var tomorrow = !upcoming.length;
+    var list = tomorrow ? trips(direction, now.tomorrow) : upcoming;
+    var offset = tomorrow ? 1440 : 0;
+
+    $('heroLabel').textContent = tomorrow ? 'На сегодня рейсов больше нет. Первый завтра в' : 'Ближайший автобус в';
+    $('heroTime').textContent = clock(list[0]);
+    $('heroTime').dateTime = clock(list[0]);
+    var left = list[0] + offset - now.minutes;
+    $('heroWait').textContent = left === 0 ? 'отправляется сейчас' : wait(left);
+    $('heroStop').textContent = SCHEDULE[direction].stop;
+
+    $('barRoute').textContent = SCHEDULE[direction].title;
+    $('barTime').textContent = clock(list[0]);
+    $('barTime').dateTime = clock(list[0]);
+    $('barWait').textContent = tomorrow ? 'завтра' : wait(left);
+
+    var next = list.slice(1, 4);
+    $('following').hidden = !next.length;
+    fill($('followingList'), next.map(function (t) {
+      var item = el('li');
+      item.appendChild(timeEl(t));
+      item.appendChild(el('span', '', tomorrow ? 'завтра' : wait(t - now.minutes)));
+      return item;
+    }));
+  }
+
+  function renderSchedule() {
+    var live = day === now.today;
+    var all = trips(direction, day);
+    var next = live ? all.filter(function (t) { return t >= now.minutes; })[0] : undefined;
+    var table = SCHEDULE[direction][day];
+
+    $('scheduleTitle').textContent = DAY_NAME[day];
+    $('scheduleRange').textContent = 'Первый ' + clock(all[0]) + ', последний ' + clock(all[all.length - 1]);
+    $('hint').hidden = live;
+    $('hint').textContent = 'Сегодня действует другое расписание: ' + DAY_NAME[now.today].toLowerCase() + '. Ближайший рейс показан по нему.';
+
+    fill($('hours'), Object.keys(table).sort().map(function (hour) {
+      var times = table[hour].split(' ').map(function (m) { return hour * 60 + Number(m); });
+      var row = el('li', 'hour');
+      if (live && times[times.length - 1] < now.minutes) row.classList.add('past');
+      if (next !== undefined && times.indexOf(next) !== -1) row.classList.add('current');
+      var hourNum = el('span', 'hour-num num', hour);
+      hourNum.setAttribute('aria-hidden', 'true');
+      var minutes = el('ul', 'minutes');
+      times.forEach(function (t) {
+        var item = el('li');
+        var pill = timeEl(t, pad(t % 60));
+        var label = clock(t);
+        if (live && t < now.minutes) { item.className = 'past'; label += ', ушёл'; }
+        if (t === next) { item.className = 'next'; label += ', ближайший'; }
+        pill.setAttribute('role', 'text');
+        pill.setAttribute('aria-label', label);
+        pill.title = label;
+        item.appendChild(pill);
+        minutes.appendChild(item);
+      });
+      row.appendChild(hourNum);
+      row.appendChild(minutes);
+      return row;
+    }));
+  }
+
+  function render() {
+    [['direction', direction], ['day', day]].forEach(function (pair) {
+      each($(pair[0]).querySelectorAll('button'), function (button) {
+        button.setAttribute('aria-pressed', String(button.dataset.value === pair[1]));
+      });
+    });
+    renderHero();
+    renderSchedule();
+  }
+
+  $('direction').addEventListener('click', function (event) {
+    var button = event.target.closest('button');
+    if (!button) return;
+    direction = button.dataset.value;
+    store.set('direction', direction);
+    render();
+  });
+  $('day').addEventListener('click', function (event) {
+    var button = event.target.closest('button');
+    if (!button) return;
+    day = button.dataset.value;
+    render();
+  });
+
+  // Перерисовка при смене минуты; в новые сутки день недели выбирается заново
+  function tick() {
+    var fresh = getNow();
+    if (fresh.minutes === now.minutes && fresh.weekday === now.weekday) return;
+    if (fresh.weekday !== now.weekday) day = fresh.today;
+    now = fresh;
+    render();
+  }
+  setInterval(tick, 1000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) tick(); });
+
+  window.addEventListener('pageshow', tick);
+
+  // Липкая панель; касание возвращает к карточке и переключателям
+  function updateBar() {
+    $('bar').classList.toggle('shown', $('heroWait').getBoundingClientRect().bottom < 60);
+  }
+  window.addEventListener('scroll', updateBar, { passive: true });
+  window.addEventListener('resize', updateBar);
+  updateBar();
+  $('bar').addEventListener('click', function () {
+    var calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+  });
+
+  // Тема: по умолчанию системная, ручной выбор запоминается
+  var systemDark = matchMedia('(prefers-color-scheme: dark)');
+  var ICON = {
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    moon: '<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/>'
+  };
+  function systemTheme() { return systemDark.matches ? 'dark' : 'light'; }
+  function currentTheme() { return document.documentElement.dataset.theme || systemTheme(); }
+  function renderTheme() {
+    var dark = currentTheme() === 'dark';
+    var label = dark ? 'Включить светлую тему' : 'Включить тёмную тему';
+    $('theme').innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (dark ? ICON.sun : ICON.moon) + '</svg>';
+    $('theme').setAttribute('aria-label', label);
+    $('theme').title = label;
+    // При ручном выборе цвет панели браузера следует за страницей, а не за системой
+    var chosen = document.documentElement.dataset.theme;
+    each(document.querySelectorAll('meta[name="theme-color"]'), function (meta) {
+      var theme = chosen || (meta.getAttribute('media').indexOf('dark') !== -1 ? 'dark' : 'light');
+      meta.content = theme === 'dark' ? '#0d1210' : '#f2f5f3';
+    });
+  }
+  $('theme').addEventListener('click', function () {
+    var target = currentTheme() === 'dark' ? 'light' : 'dark';
+    if (target === systemTheme()) {
+      // Выбор совпал с системой: снова следуем за ней
+      delete document.documentElement.dataset.theme;
+      store.set('theme', null);
+    } else {
+      document.documentElement.dataset.theme = target;
+      store.set('theme', target);
+    }
+    renderTheme();
+  });
+  // В Safari до iOS 14 есть только addListener
+  if (systemDark.addEventListener) systemDark.addEventListener('change', renderTheme);
+  else if (systemDark.addListener) systemDark.addListener(renderTheme);
+
+  renderTheme();
+  render();
+  updateBar();
+  window.ready1067 = true;
+
+  // Офлайн-режим работает только по https-ссылке, из файла просто пропускается
+  if (location.protocol === 'https:' && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  }
+})();
+</script>
+</body>
+</html>
