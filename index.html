@@ -147,6 +147,8 @@
   .segment button[aria-pressed="true"] { background: var(--selected); color: var(--text); box-shadow: 0 1px 4px rgba(0, 0, 0, .12); }
   .segment button[aria-pressed="true"] small { color: inherit; opacity: .75; }
 
+  .day-note { grid-column: 1 / -1; color: var(--muted); font-size: 13px; line-height: 1.35; text-align: center; }
+
   /* Ближайший рейс */
   .hero { background: var(--hero); color: var(--hero-text); border-radius: 24px; padding: 22px; box-shadow: var(--shadow); }
   .hero-label { color: var(--hero-muted); font-size: 15px; }
@@ -218,6 +220,7 @@
     .static { grid-template-columns: 1fr 1fr; align-items: start; gap: 20px; }
     .notice { grid-column: 1 / -1; }
     .controls { grid-template-columns: 1fr 260px; gap: 20px; }
+    .day-note { text-align: right; }
     .hero { position: sticky; top: calc(20px + env(safe-area-inset-top)); padding: 26px; }
     .hero-time { font-size: 88px; }
     .schedule { padding: 24px 28px; }
@@ -249,6 +252,7 @@
       <button type="button" data-value="weekday">Будни</button>
       <button type="button" data-value="weekend">Выходные</button>
     </div>
+    <p class="day-note" id="dayNote" hidden></p>
   </div>
 
   <section class="hero live" aria-label="Ближайший автобус">
@@ -394,7 +398,25 @@
     });
     SCHEDULE[section.getAttribute('data-direction')] = entry;
   });
+  // Производственный календарь РФ на 2027 год: ст. 112 ТК и постановление Правительства от 17.09.2026 № 1187.
+  // На следующий год нужны новые списки; без них день определяется только по дню недели.
+  // Праздничные и перенесённые выходные дни: расписание выходных
+  var HOLIDAYS_2027 = [
+    '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04',
+    '2027-01-05', '2027-01-06', '2027-01-07', '2027-01-08',
+    '2027-02-22', '2027-02-23', // 22-е — перенос с субботы 20 февраля
+    '2027-03-08',
+    '2027-05-01', '2027-05-03', // 3-е — за субботу 1 мая
+    '2027-05-09', '2027-05-10', // 10-е — за воскресенье 9 мая
+    '2027-06-12', '2027-06-14', // 14-е — за субботу 12 июня
+    '2027-11-04', '2027-11-05', // 5-е — перенос с субботы 2 января
+    '2027-12-31' // перенос с воскресенья 3 января
+  ];
+  // Рабочие субботы и воскресенья: расписание будней
+  var WORKING_WEEKENDS_2027 = ['2027-02-20'];
+
   var DAY_NAME = { weekday: 'Будни', weekend: 'Выходные' };
+  var DAY_OF = { weekday: 'будней', weekend: 'выходных' };
   var $ = function (id) { return document.getElementById(id); };
 
   var store = {
@@ -422,16 +444,32 @@
     return 'через ' + [h ? h + ' ч' : '', m ? m + ' мин' : ''].filter(Boolean).join(' ');
   }
 
+  // Тип дня: сначала рабочие выходные, затем праздники, затем обычный день недели
+  function dayInfo(date) {
+    var key = date.toISOString().slice(0, 10);
+    var weekday = date.getUTCDay();
+    if (WORKING_WEEKENDS_2027.indexOf(key) !== -1) {
+      return { key: key, type: 'weekday', name: 'перенесённый рабочий день', note: 'Перенесённый рабочий день — расписание будней' };
+    }
+    if (HOLIDAYS_2027.indexOf(key) !== -1) {
+      return { key: key, type: 'weekend', name: 'праздничный день', note: 'Праздничный день — расписание выходных' };
+    }
+    return weekday === 0 || weekday === 6
+      ? { key: key, type: 'weekend', name: 'выходной', note: '' }
+      : { key: key, type: 'weekday', name: 'будний день', note: '' };
+  }
+
   // Московское время: UTC+3 круглый год, поэтому Intl и часовой пояс устройства не нужны
   function getNow() {
     var date = new Date(Date.now() + 3 * 3600 * 1000);
-    var weekday = date.getUTCDay();
-    var type = function (d) { return d === 0 || d === 6 ? 'weekend' : 'weekday'; };
+    var info = dayInfo(date);
     return {
       minutes: date.getUTCHours() * 60 + date.getUTCMinutes(),
-      weekday: weekday,
-      today: type(weekday),
-      tomorrow: type((weekday + 1) % 7)
+      date: info.key,
+      today: info.type,
+      name: info.name,
+      note: info.note,
+      tomorrow: dayInfo(new Date(date.getTime() + 24 * 3600 * 1000)).type
     };
   }
 
@@ -456,12 +494,14 @@
   }
 
   function renderHero() {
-    var upcoming = trips(direction, now.today).filter(function (t) { return t >= now.minutes; });
+    // Рейсы считаются по выбранной вкладке. Завтрашние — по календарю, а если вкладку сменили вручную, то по ней
+    var upcoming = trips(direction, day).filter(function (t) { return t >= now.minutes; });
     var tomorrow = !upcoming.length;
-    var list = tomorrow ? trips(direction, now.tomorrow) : upcoming;
+    var tomorrowDay = day === now.today ? now.tomorrow : day;
+    var list = tomorrow ? trips(direction, tomorrowDay) : upcoming;
     var offset = tomorrow ? 1440 : 0;
 
-    $('heroLabel').textContent = tomorrow ? 'На сегодня рейсов больше нет. Первый завтра в' : 'Ближайший автобус в';
+    $('heroLabel').textContent = tomorrow ? 'На сегодня рейсов больше нет. Первый завтра, по расписанию ' + DAY_OF[tomorrowDay] + ', в' : 'Ближайший автобус в';
     $('heroTime').textContent = clock(list[0]);
     $('heroTime').dateTime = clock(list[0]);
     var left = list[0] + offset - now.minutes;
@@ -484,20 +524,19 @@
   }
 
   function renderSchedule() {
-    var live = day === now.today;
     var all = trips(direction, day);
-    var next = live ? all.filter(function (t) { return t >= now.minutes; })[0] : undefined;
+    var next = all.filter(function (t) { return t >= now.minutes; })[0];
     var table = SCHEDULE[direction][day];
 
     $('scheduleTitle').textContent = DAY_NAME[day];
     $('scheduleRange').textContent = 'Первый ' + clock(all[0]) + ', последний ' + clock(all[all.length - 1]);
-    $('hint').hidden = live;
-    $('hint').textContent = 'Сегодня действует другое расписание: ' + DAY_NAME[now.today].toLowerCase() + '. Ближайший рейс показан по нему.';
+    $('hint').hidden = day === now.today;
+    $('hint').textContent = 'По календарю сегодня ' + now.name + ' — показан расчёт по расписанию ' + DAY_OF[day];
 
     fill($('hours'), Object.keys(table).sort().map(function (hour) {
       var times = table[hour].split(' ').map(function (m) { return hour * 60 + Number(m); });
       var row = el('li', 'hour');
-      if (live && times[times.length - 1] < now.minutes) row.classList.add('past');
+      if (times[times.length - 1] < now.minutes) row.classList.add('past');
       if (next !== undefined && times.indexOf(next) !== -1) row.classList.add('current');
       var hourNum = el('span', 'hour-num num', hour);
       hourNum.setAttribute('aria-hidden', 'true');
@@ -506,7 +545,7 @@
         var item = el('li');
         var pill = timeEl(t, pad(t % 60));
         var label = clock(t);
-        if (live && t < now.minutes) { item.className = 'past'; label += ', ушёл'; }
+        if (t < now.minutes) { item.className = 'past'; label += ', ушёл'; }
         if (t === next) { item.className = 'next'; label += ', ближайший'; }
         pill.setAttribute('role', 'text');
         pill.setAttribute('aria-label', label);
@@ -526,6 +565,9 @@
         button.setAttribute('aria-pressed', String(button.dataset.value === pair[1]));
       });
     });
+    // При ручном выборе другой вкладки тип дня называет подсказка над сеткой
+    $('dayNote').hidden = !now.note || day !== now.today;
+    $('dayNote').textContent = now.note;
     renderHero();
     renderSchedule();
   }
@@ -544,11 +586,11 @@
     render();
   });
 
-  // Перерисовка при смене минуты; в новые сутки день недели выбирается заново
+  // Перерисовка при смене минуты; в новые сутки вкладка выбирается заново
   function tick() {
     var fresh = getNow();
-    if (fresh.minutes === now.minutes && fresh.weekday === now.weekday) return;
-    if (fresh.weekday !== now.weekday) day = fresh.today;
+    if (fresh.minutes === now.minutes && fresh.date === now.date) return;
+    if (fresh.date !== now.date) day = fresh.today;
     now = fresh;
     render();
   }
