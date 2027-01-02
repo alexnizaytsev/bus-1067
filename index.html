@@ -160,6 +160,18 @@
   .following time { display: block; font-size: 21px; font-weight: 650; }
   .following span { display: block; color: var(--hero-muted); font-size: 13px; line-height: 1.35; }
 
+  .where {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px; margin-top: 18px; padding: 10px 16px; border-radius: 14px;
+    background: var(--hero-line); color: var(--hero-text);
+    font-size: 16px; font-weight: 600; text-decoration: none;
+    -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+    transition: opacity .18s;
+  }
+  .where:active { opacity: .7; }
+  .where:focus-visible { outline: 3px solid var(--hero-text); outline-offset: 2px; }
+  .where svg { width: 20px; height: 20px; flex: none; }
+
   /* Компактная панель: появляется, когда карточка рейса ушла за верхний край */
   .bar {
     position: fixed; z-index: 10; top: 0; left: 0; right: 0; width: 100%;
@@ -264,6 +276,10 @@
       <p class="hero-label">Следующие рейсы</p>
       <ul id="followingList"></ul>
     </div>
+    <a class="where" id="where" href="https://yandex.ru/maps/-/C2AnQ-IX" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.2-7-11.5a7 7 0 0 1 14 0c0 5.3-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Где автобус сейчас
+    </a>
   </section>
 
   <main class="schedule live">
@@ -417,6 +433,11 @@
 
   var DAY_NAME = { weekday: 'Будни', weekend: 'Выходные' };
   var DAY_OF = { weekday: 'будней', weekend: 'выходных' };
+  // Остановки отправления в Яндекс Картах
+  var MAP_URL = {
+    toMetro: 'https://yandex.ru/maps/-/C2AnQ-IX', // «СберСити»
+    toCity: 'https://yandex.ru/maps/-/C2AnUK--' // «Метро Строгино, восточный вход», 7А/7Б
+  };
   var $ = function (id) { return document.getElementById(id); };
 
   var store = {
@@ -507,6 +528,7 @@
     var left = list[0] + offset - now.minutes;
     $('heroWait').textContent = left === 0 ? 'отправляется сейчас' : wait(left);
     $('heroStop').textContent = SCHEDULE[direction].stop;
+    $('where').href = MAP_URL[direction];
 
     $('barRoute').textContent = SCHEDULE[direction].title;
     $('barTime').textContent = clock(list[0]);

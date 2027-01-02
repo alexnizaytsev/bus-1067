@@ -1,6 +1,6 @@
 // Офлайн-режим: сначала сеть, чтобы расписание было свежим, а без неё — сохранённая копия
 var PREFIX = 'bus-1067-';
-var CACHE = PREFIX + 'v2';
+var CACHE = PREFIX + 'v3';
 var FILES = ['./', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 var TIMEOUT = 3000;
 
